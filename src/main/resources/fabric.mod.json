@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "resistance_controller",
+  "version": "${version}",
+  "name": "Resistance Controller",
+  "description": "Configurable damage reduction for the Resistance effect to prevent invincibility.",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/resistance_controller/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.ledok.resistance_controller.client.ResistanceControllerModDataGenerator"
+    ],
+    "main": [
+      "net.ledok.resistance_controller.ResistanceControllerMod"
+    ]
+  },
+  "mixins": [
+    "resistance_controller.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
